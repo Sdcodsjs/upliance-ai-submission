@@ -88,9 +88,4 @@ Not pure random - slightly higher bomb chance when losing. Makes the game more i
 **Move shortcuts:**
 Accept r/p/s/b and even emojis because typing "scissors" every time is annoying.
 
-## What I'd add with more time
 
-- Save/load games
-- Difficulty settings
-- Better UI
-- Stats tracking
